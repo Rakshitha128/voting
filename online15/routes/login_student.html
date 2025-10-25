@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Student Login</title>
+    <link rel="stylesheet" href="../css/stylesheet.css">
+</head>
+<body>
+    <style>
+    
+    #headerSection h1 {
+        font-family: 'Cambria', 'Georgia', 'Times New Roman', serif; /* Desired font-family */
+        font-size: 50px; /* Font size */
+        font-weight: bold; /* Optional: bold text */
+        color: #828dff; /* Red text */
+        text-shadow: 2px 2px 5px rgba(0, 0, 0, 0.7); /* Text shadow */
+    }
+</style>
+    
+    <center>
+        <div id="headerSection">
+            <a href="javascript:history.back()"><button id="logoutbtn" style="float:left">Go Back</button></a>
+            <a href="../"><button id="logoutbtn">Home</button></a>
+            <h1>Student Login</h1>
+        </div>
+        <form id="loginForm" action="../api/login_student.php" method="POST"><br><br>
+            <input type="text" name="student_id" id="student_id" placeholder="Enter Student_ID" required><br><br>
+            <input type="password" name="password" id="password" placeholder="Enter Password" required><br><br>
+            <select name="role" required>
+                <option value="1"><center>Voter</center></option>
+                <option value="2"><center>Candidate</center></option>
+            </select><br><br>
+            <button id="loginbtn" type="submit" style="width:30%">Login</button><br><br>
+            New student? <a href="register_student.html">Register here</a><br><br>
+        </form>
+    </center>
+</body>
+</html>
+
+

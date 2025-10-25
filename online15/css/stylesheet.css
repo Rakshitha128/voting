@@ -1,0 +1,182 @@
+/* General Styles */
+body {
+    background-color: #000430;
+    font-family: Arial, sans-serif;
+    margin: 0;
+    padding: 0;
+    color: #fff; /* White text for readability */
+}
+
+
+#headerSection {
+    padding: 20px;
+    text-align: center;
+    background-color: #000430; /* Black background */
+    color: #fff; /* White text for contrast */
+}
+
+#headerSection h1 {
+    font-family: 'Cambria', 'Georgia', 'Times New Roman', serif; /* Desired font-family */
+    font-size: 50px; /* Font size */
+    font-weight: bold; /* Optional: bold text */
+    color: #828dff; /* Red text */
+    text-shadow: 2px 2px 5px rgba(0, 0, 0, 0.7); /* Text shadow */
+}
+
+/* Buttons */
+button {
+    padding: 10px;
+    border-radius: 5px;
+    font-size: 15px;
+    cursor: pointer;
+    background-color: #828dff; /* Red buttons */
+    color: #fff; /* White button text */
+    border: none;
+}
+
+#logoutbtn {
+    float: right;
+    margin: 10px;
+    width:10%;
+}
+#loginbtn {
+    margin: 10px 5px; /* Adds space around each button */
+    padding: 10px 20px;
+    background-color: #828dff;
+    color: white;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    font-size: 16px;
+}
+
+#votebtn:hover,
+#loginbtn:hover,
+#logoutbtn:hover {
+    background-color: #828dff; /* Darker red for hover effect */
+}
+
+#votedbtn {
+    background-color: green; /* Disabled vote button */
+    color: white;
+    cursor: not-allowed;
+}
+
+/* Input Fields */
+#loginForm input {
+    padding: 10px;
+    border-radius: 5px;
+    border: 2px solid #828dff; /* Dark border for contrast */
+    margin-bottom: 15px;
+    width: 60%;
+    background-color: #000430; /* Dark input background */
+    color: white; /* White input text */
+}
+
+#registerForm input {
+    padding: 10px;
+    border-radius: 5px;
+    border: 2px solid #828dff; /* Dark border for contrast */
+    margin-bottom: 15px;
+    width: 80%;
+    background-color: #000430; /* Dark input background */
+    color: white; /* White input text */
+}
+
+
+/* Dropbox */
+#dropbox,
+ #loginForm select {
+    padding: 10px;
+    border-radius: 5px;
+    width: 64%;
+    background-color: #000430; /* Match input background */
+    color: white ; /* White text */
+    border: 2px solid #828dff;
+}
+
+#dropbox,
+ #registerForm select {
+    padding: 10px;
+    border-radius: 5px;
+    width: 84%;
+    background-color: #000430; /* Match input background */
+    color: white ; /* White text */
+    border: 2px solid #828dff;
+}
+
+
+/* Images */
+#imagecss,
+#imagepart img {
+    padding: 10px;
+    border: 2px solid #ff0000; /* Red border for emphasis */
+    border-radius: 5px;
+    width: 30%;
+}
+
+/* Profile Section */
+#Profile {
+    background-color: #111; /* Slightly lighter black for contrast */
+    width: 30%;
+    padding: 20px;
+    float: left;
+    text-align: left;
+    margin: 20px;
+    
+}
+
+
+
+/* Voting Section */
+#VotingSection {
+    width: 65%;
+    float: right;
+    padding: 20px;
+    background-color: #111; /* Match profile section background */
+    margin: 20px;
+    box-shadow: 0 0 10px rgba(255, 0, 0, 0.5); /* Red glow shadow */
+}
+
+#VotingSection div {
+    margin-bottom: 20px;
+}
+
+#VotingSection img {
+    border-radius: 10px;
+}
+
+/* Main Section */
+#mainSection {
+    padding: 20px;
+}
+
+/* HR Styling */
+hr {
+    border: 1px solid #444; /* Subtle dark horizontal rule */
+    margin: 20px 0;
+}
+
+/* Forms */
+form {
+    margin: 20px auto;
+    width: 40%;
+    background-color: #171c48; /* Match other sections */
+    padding: 20px;
+    border-radius: 10px;
+    border-color: #171c48; /* Red glow shadow */
+}
+
+form h2 {
+    margin-bottom: 20px;
+    color: #ff0000; /* Red form titles */
+}
+
+#address {
+    width: 85%; /* Adjusted width for address input */
+    background-color: #333; /* Dark input background */
+    color: #fff; /* White input text */
+}
+a{
+    color: skyblue;
+}
